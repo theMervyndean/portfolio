@@ -18,6 +18,7 @@ This site presents my work building practical AI-powered products, intelligent w
 | CornerBizness AI | AI sales agent for local businesses | Planning and specification stage |
 | AI Creative Production | AI UGC and promotional video | Ongoing freelance work |
 | Branch AI Academy | AI training for beginners | Training initiative |
+| Form to Sheet, Gmail and Tracking ID | Workflow automation with Make (TS Academy course project) | Course project, phase 1 |
 
 CornerBrief and Corner Streams are prototypes, not verified production deployments. Screenshots show sample data, with personal details blurred.
 
