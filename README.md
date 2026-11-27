@@ -32,7 +32,7 @@ CornerBrief and Corner Streams are prototypes, not verified production deploymen
 - Services and client feedback sections
 - Scrolling tools strip with logos
 - Floating WhatsApp button that opens a chat without showing the phone number on the page
-- Copy-to-clipboard email button
+- "Send me a message" button and a copy-email button, so the address is not printed on the page
 - Respects `prefers-reduced-motion`
 - Favicon and home-screen icon
 
@@ -100,7 +100,6 @@ Images and videos are embedded as base64 text, so the file is large (about 7 MB)
 
 ## Contact
 
-- Email: mervyndeanhilary@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mervyndeanhilary101293
 - GitHub: https://github.com/themervyndean
 
