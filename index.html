@@ -55,10 +55,10 @@ p{margin:0}
 /* nav */
 .nav{position:fixed;z-index:50;top:calc(env(safe-area-inset-top,0px) + 12px);left:0;right:0;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));pointer-events:none}
-.pill{pointer-events:auto;max-width:940px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;
+.pill{pointer-events:auto;max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;
   background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);
   border-radius:999px;padding:8px 10px 8px 18px;box-shadow:var(--shadow);transition:transform .3s,padding .3s,max-width .3s}
-.nav.small .pill{max-width:800px;padding-top:5px;padding-bottom:5px}
+.nav.small .pill{max-width:900px;padding-top:5px;padding-bottom:5px}
 .logo{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:-.04em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
 .logo i{width:28px;height:28px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#fff;font-style:normal;font-size:.78rem;letter-spacing:0}
 .links{display:flex;gap:4px;align-items:center}
@@ -72,6 +72,7 @@ p{margin:0}
 .burger{position:relative;overflow:hidden;display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--pale);cursor:pointer;place-items:center;transition:transform .25s,background .25s}
 .burger:hover{background:#CFE3FF;transform:scale(1.08)}
 .burger:active{transform:scale(.92)}
+@media(max-width:1020px) and (min-width:761px){.links a{padding:9px 9px;font-size:.82rem}.logo{font-size:1.02rem}}
 @media(max-width:760px){
   .burger{display:grid}
   .links{position:absolute;top:calc(100% + 8px);left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));flex-direction:column;align-items:stretch;
@@ -483,7 +484,7 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display
 
 <header class="nav" id="nav">
   <div class="pill">
-    <a class="logo" href="#top" aria-label="Mervyndean Hilary, back to top"><i>MH</i>Mervyndean</a>
+    <a class="logo" href="#top" aria-label="Mervyndean Hilary, back to top"><i>MH</i>Mervyndean Hilary</a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#work">Work</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="cta" href="#contact">Contact</a>
     </nav>
